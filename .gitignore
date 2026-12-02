@@ -1,3 +1,4 @@
 .claude/
 *.pdf
 2.png
+!assets/*.pdf
